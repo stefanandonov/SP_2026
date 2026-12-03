@@ -26,12 +26,14 @@ int main () {
     }
 
     //2. push all elements to the right, backwards
-    for (int i = 0; i < ; ++i) {
-        
+    for (int i = n-1; i >= k ; --i) {
+        array[i]=array[i-k];
     }
     
     //3. put the last element (temp) in the beginning
-
+    for (int i = 0; i < k; ++i) {
+        array[i]=temp[i];
+    }
 
     for (int i = 0; i < n; ++i) {
         cout << array[i] << " ";
